@@ -1,14 +1,14 @@
 // Kris Lee, 6/30/2026
 "use strict";
 
-const favMonth = prompt("What is your favorite month?", "April").toLowerCase();
+const favMonth = prompt("What is your favorite month?", "April");
 
 // Ensure favMonth is not empty or null
 if (!favMonth || favMonth.trim() == "") {
     alert("You need to type something at least.");
     location.reload();
 } else {
-    switch(favMonth) {
+    switch(favMonth.toLowerCase()) {
         // Spring months
         case "march":
         case "april":
